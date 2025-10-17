@@ -1,0 +1,235 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f5f6fa;
+    color: #1e293b;
+    display: flex;
+    min-height: 100vh;
+}
+
+.dashboard-content{
+    flex: 1;
+    display: grid;
+    grid-template-columns: .25fr 1fr;
+    height: 100vh;
+}
+
+.side-nav{
+    padding: 16px;
+    display: block;
+    border-right: 1px solid black;
+    background-color: #1e293b;
+    color: #fff;
+}
+
+.nav-list{
+    height: 90vh;
+    font-size: 16px;
+    text-align: center;
+    text-align:justify;
+    list-style: none;
+}
+
+.nav-list button{
+    color: #cbd5e1;
+    background: none;
+    display: flex;
+    padding: 16px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 32px;
+    margin-top: 32px;
+    border: none;
+    width: 100%;
+    height: auto;
+}
+
+.nav-list button:hover,
+.nav-list button.active {
+    background-color: #334155;
+    color: #fff;
+}
+
+
+.side-summary{
+    display: grid;
+}
+
+.stock-summary{
+    display: flex;
+    justify-content: space-around;
+    padding: 12px;
+}
+
+.best-sell, 
+.low-supply{
+    padding: 12px;
+    width: 32rem;
+    text-align: center;
+    font-size: 14px;
+    border-radius: 12px;
+    background-color: #fff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.stock-sales{
+    padding: 14px;
+}
+
+#total-sales{
+    width: 400;
+    height: 200;
+    background-color: red;
+    padding: 12px;
+}
+
+/*---------------*/
+#inventory{
+    width: 100%;
+    padding: 12px;
+}
+
+.inventory-nav{
+    width: inherit;
+    display: flex;
+    justify-content: end;
+    background-color: #fff;
+    padding: 10px 20px;
+    border-bottom: 1px solid black;
+}
+
+.inventory-stocks {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+#manage{
+    background-color: rgba(12, 232, 12, 0.842);
+    padding: 6px;
+    font-size: 12px;
+}
+
+#inventory table{
+    width: 100%;
+    border-collapse: collapse;
+    padding: 12px;
+    overflow: hidden;
+    margin-top: 48px;
+}
+
+th,
+td{
+    background-color: #fff;
+    padding: 12px 24px;
+    border-bottom: 1px solid black;
+}
+
+#edit-stock,
+#delete-item{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 4px;
+}
+
+.product-img{
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+
+
+
+
+
+/*-----------------*/
+
+#stock-management {
+    position: fixed;
+    top: 0;
+    left: 220px; /* matches your sidebar width */
+    width: calc(100% - 220px);
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.95);
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.2);
+    padding: 2rem;
+    z-index: 10;
+    display: none;
+    overflow-y: auto;
+    transition: opacity 0.3s ease-in-out;
+}
+
+
+.description{
+    font-weight: bold;
+    margin: 12px;
+}
+
+.management-table{
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+}
+
+.management-table input{
+    max-width: 800px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    margin-bottom: 24px;
+    padding: 8px;
+}
+
+#p-name,
+#p-price,
+#p-quantity{
+    font-size: 12px;
+}
+
+.management-table #p-image{
+    width: 350px;
+    height: 120px;
+}
+
+.options{
+    display: flex;
+    padding: 4px;
+    gap:24px;
+}
+
+#confirm-edit,
+#exit-edit{
+    padding: 8px;
+    width: 120px;
+}
+
+#confirm-edit {
+    background-color: #10b981;
+}
+
+#confirm-edit:hover {
+    transition: 0.5s;
+    background-color: #0c9605;
+}
+
+#exit-edit {
+    background-color: #ef4444;
+}
+
+#exit-edit:hover {
+    transition: 0.5s;
+    background-color: #e71010;
+}

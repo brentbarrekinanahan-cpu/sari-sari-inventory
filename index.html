@@ -1,0 +1,101 @@
+<!--NOTES AT THE END OF THE HTML-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+
+    <section class="dashboard-content">
+        <div class="side-nav">
+            <ul class="nav-list">
+                <li><button id="dashboard" onclick="">Dashboard</button></li>
+                <li><button id ="storage" onclick="">Storage and Management</button></li>
+            </ul>
+        </div>
+
+
+        <section class="side-summary">
+            <div class="stock-summary">
+                <div class="best-sell">
+                    <h1>Best Seller</h1>
+                    <!--some code for the js-->
+                </div>
+                <div class="low-supply">
+                    <h1>Low Supply</h1>
+                    <!--some code for the js-->
+                </div>
+            </div>
+            <div class="stock-sales">
+                <h1>Montly Sales</h1>
+                <canvas id="total-sales"><!--for chart canvas--></canvas>
+            </div>
+        </section>
+    </section>
+
+    <section id="inventory">
+        <nav class="inventory-nav">
+            <button id="manage" onclick="">Manage Stock</button>
+        </nav>
+
+        <div class="inventory-stocks">
+            <h2>Inventory Stocks</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>img</th>
+                        <th>Product Name</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Action</th>
+                    </tr>
+                    <tbody>
+                        <tr>
+                            <th><img src="" alt="product-image" class="product-img">This one is gonna be massive bruh</th>
+                            <th>test</th> <!--Get info from the data base-->
+                            <th>test</th>
+                            <th>test</th>
+                            <th><button id="edit-stock">Edit</button><button id="delete-item">Remove</button></th>
+                            
+                        </tr>
+                    </tbody>
+                </thead>
+            </table>
+        </div>
+    </section>
+        
+    <section id="stock-management">
+        <h1 class="description">Manage Inventory</h1>
+        <div class="management-table">
+            <input type="text" placeholder="Product Name" id="p-name">
+            <input type="text" placeholder="Product Price" id="p-price">
+            <input type="number" placeholder="Quantity" id="p-quantity">
+            <input type="image" placeholder="Product Image" id="p-image">
+
+            <div class="options">
+                <button id="confirm-edit" onclick="">Confirm</button>
+                <button id="exit-edit" onclick="">Back</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+
+<!--This is the very outline of html css and bound to change
+    Paki add nalang sa js and database side ani and
+    pa help rakos electron if needed nako
+    nag butang rapod kog js pero minimal pa kaayo ang functions ana. Lastly
+    ako nay bahala ana sa dashboard i might even remove it.
+    
+    tiwas sa ko sa html css later-->
+
+
